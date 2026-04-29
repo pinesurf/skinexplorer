@@ -1,1 +1,1 @@
-# skinexplorer
+# CS2 Skin explorer
